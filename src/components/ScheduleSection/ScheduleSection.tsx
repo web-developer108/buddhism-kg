@@ -4,11 +4,11 @@ import styles from './ScheduleSection.module.css';
 const weekDays = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'] as const;
 
 const schedule = {
-    mon: '19:00',
+    mon: '18:00',
     tue: '',
-    wed: '20:00',
+    wed: '18:00',
     thu: '',
-    fri: '19:00',
+    fri: '18:00',
     sat: '',
     sun: '',
 };
